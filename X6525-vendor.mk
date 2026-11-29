@@ -1235,9 +1235,7 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X6525/proprietary/vendor/etc/permissions/com.transsion.hardware.display.camera_notch.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/com.transsion.hardware.display.camera_notch.xml \
     vendor/infinix/X6525/proprietary/vendor/etc/permissions/vendor.sprd.hardware.soter.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/vendor.sprd.hardware.soter.xml \
     vendor/infinix/X6525/proprietary/vendor/etc/power_info.db:$(TARGET_COPY_OUT_VENDOR)/etc/power_info.db \
-    vendor/infinix/X6525/proprietary/vendor/etc/power_resource_file_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_resource_file_info.xml \
     vendor/infinix/X6525/proprietary/vendor/etc/power_resource_id_define.txt:$(TARGET_COPY_OUT_VENDOR)/etc/power_resource_id_define.txt \
-    vendor/infinix/X6525/proprietary/vendor/etc/power_scene_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_scene_config.xml \
     vendor/infinix/X6525/proprietary/vendor/etc/power_scene_id_define.txt:$(TARGET_COPY_OUT_VENDOR)/etc/power_scene_id_define.txt \
     vendor/infinix/X6525/proprietary/vendor/etc/primary_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/primary_audio_policy_configuration.xml \
     vendor/infinix/X6525/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
