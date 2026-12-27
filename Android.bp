@@ -588,24 +588,6 @@ cc_prebuilt_binary {
 	soc_specific: true,
 }
 
-cc_prebuilt_binary {
-	name: "wpa_supplicant",
-	owner: "infinix",
-	srcs: ["proprietary/vendor/bin/hw/wpa_supplicant"],
-	init_rc: ["proprietary/vendor/etc/init/android.hardware.wifi.supplicant-service.rc"],
-	shared_libs: [
-		"libkeystore-engine-wifi-hidl",
-		"libkeystore-wifi-hidl",
-	],
-	relative_install_path: "hw",
-	compile_multilib: "64",
-	check_elf_files: false,
-	strip: {
-		none: true,
-	},
-	soc_specific: true,
-}
-
 cc_prebuilt_library_shared {
 	name: "android.hardware.bluetooth.audio-impl",
 	owner: "infinix",
